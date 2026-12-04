@@ -1,0 +1,4 @@
+Experiment_ID,Experiment_Name,Funnel_Stage,Start_Date,End_Date,Variant,Audience,Impressions_or_Eligible_Users,Clicks_or_Core_Actions,Signups_or_Activated_Users,Primary_Metric,Result,Guardrail_Result,Decision,Learning,Next_Action
+EXP-01,Short-form creative message test,Acquisition,,,A/B,,,,,CTR,,,,,
+EXP-02,Guided first-plan onboarding,Activation,,,A/B,,,,,Activation rate within 24h,,,,,
+EXP-03,Opt-in weekly planning reminder,Retention,,,A/B,,,,,Week-1 retention,,,,,

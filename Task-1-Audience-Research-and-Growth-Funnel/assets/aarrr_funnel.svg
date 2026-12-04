@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760">
+<rect width="1200" height="760" fill="#f7fafc"/>
+<text x="600" y="62" text-anchor="middle" font-family="Arial" font-size="34" font-weight="700" fill="#12233f">StudyPilot AI — AARRR Growth Funnel</text>
+<text x="600" y="100" text-anchor="middle" font-family="Arial" font-size="18" fill="#52647d">From first discovery to sustainable value</text>
+<g font-family="Arial" text-anchor="middle">
+<path d="M180 145 H1020 L970 245 H230 Z" fill="#d9ecff" stroke="#3986c8" stroke-width="2"/>
+<text x="600" y="185" font-size="27" font-weight="700" fill="#164e80">1. ACQUISITION</text><text x="600" y="218" font-size="18" fill="#164e80">Discover StudyPilot AI • Reach relevant students • Visit landing page</text>
+<path d="M230 260 H970 L920 360 H280 Z" fill="#dff5ee" stroke="#3b9b7a" stroke-width="2"/>
+<text x="600" y="300" font-size="27" font-weight="700" fill="#17634c">2. ACTIVATION</text><text x="600" y="333" font-size="18" fill="#17634c">Add course + task • Generate first weekly study plan</text>
+<path d="M280 375 H920 L870 475 H330 Z" fill="#fff0d7" stroke="#c58a2b" stroke-width="2"/>
+<text x="600" y="415" font-size="27" font-weight="700" fill="#805314">3. RETENTION</text><text x="600" y="448" font-size="18" fill="#805314">Review plan • Complete sessions • Return next week</text>
+<path d="M330 490 H870 L820 590 H380 Z" fill="#eee7ff" stroke="#8665bd" stroke-width="2"/>
+<text x="600" y="530" font-size="27" font-weight="700" fill="#563b88">4. REFERRAL</text><text x="600" y="563" font-size="18" fill="#563b88">Share a useful template • Invite a classmate</text>
+<path d="M380 605 H820 L790 690 H410 Z" fill="#ffe4e7" stroke="#c45d6c" stroke-width="2"/>
+<text x="600" y="640" font-size="27" font-weight="700" fill="#853744">5. REVENUE</text><text x="600" y="670" font-size="18" fill="#853744">Upgrade only when premium value is clear</text>
+</g></svg>
