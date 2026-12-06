@@ -1,7 +1,0 @@
-Metric,Value,Unit,Basis
-Monthly ARPU,12.0,USD/month,Planning assumption
-Gross margin,0.8,fraction,Planning assumption
-Monthly churn,0.08,fraction,Planning assumption
-Estimated LTV,120.00000000000001,USD,ARPU × gross margin ÷ monthly churn
-Blended CAC,8.315875613747954,USD/customer,Campaign spend ÷ new customers
-Estimated LTV:CAC,14.430230269631965,x,Estimated LTV ÷ blended CAC
