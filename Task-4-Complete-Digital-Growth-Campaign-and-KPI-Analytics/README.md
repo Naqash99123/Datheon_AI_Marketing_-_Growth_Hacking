@@ -1,80 +1,65 @@
 # StudyPilot AI — Digital Growth Campaign & KPI Analytics
 
-**Datheon AI Marketing & Growth Hacking Internship · Task 4**  
-**Reporting window:** September–November 2026 · **Currency:** USD
+**Datheon AI Marketing & Growth Hacking Internship — Task 4**
 
-> **DATA STATUS: SIMULATED PORTFOLIO DATA.** StudyPilot AI is a fictional concept. No real campaign was launched, no real traffic/spend/customer/revenue data was collected, and no GA4 property or live Looker Studio report is connected.
+## Project Overview
 
-## 1. Executive summary
-This capstone demonstrates how a growth marketer organizes acquisition data, calculates funnel performance, estimates unit economics and prioritizes experiments. The illustrative dataset contains 297,200 impressions, 12,529 sessions, 2,662 leads and 611 new customers. Illustrative spend is $5,081, attributed revenue is $7,332, blended CAC is $8.32, and ROAS is 1.44x.
+This project demonstrates a digital growth campaign analysis for StudyPilot AI, a fictional AI-powered study planning platform.
 
-## 2. Objective and funnel
-**Objective:** demonstrate a measurable acquisition framework for a fictional AI study-planning product.  
-**Funnel:** impressions → clicks → sessions → leads → new customers.
+The project focuses on marketing performance measurement, customer acquisition, conversion funnels, channel analysis, and estimated unit economics.
 
-## 3. KPI scorecard
-| KPI | Illustrative result |
-|---|---:|
-| Impressions | 297,200 |
-| Clicks | 15,932 |
-| CTR | 5.36% |
-| Sessions | 12,529 |
-| Leads | 2,662 |
-| Session-to-lead rate | 21.25% |
-| New customers | 611 |
-| Lead-to-customer rate | 22.95% |
-| Spend | $5,081.00 |
-| Blended CAC | $8.32 |
-| Attributed revenue | $7,332.00 |
-| ROAS | 1.44x |
+**Reporting Period:** September–November 2026  
+**Currency:** USD
 
-**Formulas:** CTR = clicks ÷ impressions; session-to-lead = leads ÷ sessions; lead-to-customer = customers ÷ leads; CAC = spend ÷ customers; ROAS = attributed revenue ÷ spend.
+> **Important:** All campaign data is simulated for portfolio and learning purposes. No real advertising campaigns or live GA4 integrations are claimed.
 
-## 4. Channel analysis
-- **Email:** 2,052 sessions, 616 leads, 185 customers; CAC $1.54; ROAS 7.79x.
-- **Organic Search:** 2,560 sessions, 640 leads, 128 customers; CAC $0.00; ROAS N/A.
-- **Paid Search:** 3,240 sessions, 648 leads, 162 customers; CAC $15.00; ROAS 0.80x.
-- **Referral:** 1,107 sessions, 221 leads, 55 customers; CAC $5.93; ROAS 2.02x.
-- **Social Media:** 3,570 sessions, 537 leads, 81 customers; CAC $25.19; ROAS 0.48x.
+## Key Performance Indicators
 
-Email has the strongest illustrative efficiency among channels with spend. Paid search supplies meaningful paid volume. Organic search has no direct media spend in this sample, so its CAC/ROAS is not comparable; SEO/content costs are excluded. These are directional observations from simulated data, not proven causal results.
+- Impressions: 297,200
+- Sessions: 12,529
+- Leads: 2,662
+- New Customers: 611
+- Marketing Spend: $5,081
+- Attributed Revenue: $7,332
+- Blended Customer Acquisition Cost: $8.32
+- Return on Ad Spend: 1.44x
 
-## 5. Unit economics
-- Blended CAC = $5,081.00 ÷ 611 = **$8.32**.
-- Monthly ARPU assumption = **$12.00**.
-- Gross margin assumption = **80%**.
-- Monthly churn assumption = **8%**.
-- Estimated LTV = ARPU × gross margin ÷ monthly churn = **$120.00**.
-- Estimated LTV:CAC = **14.43x**.
+## Project Deliverables
 
-ARPU, margin and churn are planning assumptions, not observed data. Replace them with actual billing and cohort-retention data.
+| File | Description |
+|---|---|
+| 01_Campaign_Performance_Dataset.csv | Campaign performance data |
+| 02_Channel_KPI_Summary.csv | Channel-wise KPI analysis |
+| 03_Unit_Economics_and_Assumptions.csv | LTV and CAC calculations |
+| 04_Interactive_KPI_Dashboard.html | Interactive dashboard sample |
+| 05_GA4_and_Looker_Studio_Setup_Guide.md | Analytics setup guide |
+| 06_Task_4_Executive_Report.pdf | Final executive report |
+| 07_Task_4_Editable_Report.docx | Editable report |
+| 08_Task_4_Executive_Deck.pptx | Presentation slides |
 
-## 6. Growth playbook
-1. Test a benefit-led landing-page headline against a feature-led headline; measure session-to-lead rate.
-2. Separate high-intent paid-search keywords from broad research terms; measure qualified lead rate and CAC.
-3. Build SEO content clusters around specific student problems; measure organic sessions and assisted signups.
-4. Test onboarding emails and a first-session checklist; measure activation and week-one retention.
-5. Introduce referral prompts after meaningful product milestones; measure referred activated users.
+## Main Findings
 
-Change one major variable at a time and define audience, duration and success criteria before each test.
+- Email demonstrated the strongest efficiency among channels with advertising spend.
+- Referral marketing showed promising acquisition efficiency.
+- Paid Search generated customer volume but had a ROAS below 1.
+- Social Media had the highest customer acquisition cost among the paid channels.
 
-## 7. 30/60/90-day roadmap
-| Period | Actions | Success measure |
-|---|---|---|
-| Days 1–30 | Implement and validate GA4, events, UTMs and baseline tracking | Reliable measurement baseline |
-| Days 31–60 | Run landing-page and paid-search tests | Qualified lead rate and measured CAC |
-| Days 61–90 | Expand validated content/creative; test retention and referrals | Cohort retention and sustainable unit economics |
+## Tools and Skills Demonstrated
 
-## 8. Limitations and next steps
-This is a simulated portfolio exercise. The included HTML dashboard is a local demonstration built from sample CSV data, not a live GA4 or Looker Studio report. Replace the dataset with verified analytics, CRM and billing data before making operational decisions.
+- Digital Marketing Analytics
+- KPI Measurement
+- Growth Funnel Analysis
+- Customer Acquisition Cost (CAC)
+- Return on Ad Spend (ROAS)
+- Lifetime Value (LTV)
+- AI-Assisted Marketing Strategy
+- Data Visualization and Reporting
 
-## 9. Files
-- `01_Campaign_Performance_Dataset.csv`
-- `02_Channel_KPI_Summary.csv`
-- `03_Unit_Economics_and_Assumptions.csv`
-- `04_Interactive_KPI_Dashboard.html`
-- `05_GA4_and_Looker_Studio_Setup_Guide.md`
-- `06_Task_4_Executive_Report.pdf`
-- `07_Task_4_Editable_Report.docx`
-- `08_Task_4_Executive_Deck.pptx`
-- `assets/` supporting charts
+## Limitations
+
+All figures are illustrative. LTV calculations use planning assumptions, and the HTML dashboard is based on sample data rather than a live analytics connection.
+
+---
+
+**Prepared by:** Naqash Naveed  
+**Organization:** Datheon AI
