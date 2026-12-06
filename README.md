@@ -16,9 +16,12 @@ Includes campaign strategy, advertising copy, 10 original ad creative concepts, 
 
 [View Task 2](Task-2-Multi-Variant-AI-Ad-Creative-and-Copy/)
 
-## Upcoming Tasks
-- Task 3 – Email Marketing
-- Task 4 – Growth Campaign & Analytics
+### Task 4 – Digital Growth Campaign & KPI Analytics
+Includes campaign performance analysis using illustrative data, KPI calculations, estimated unit economics, a sample dashboard, and an executive presentation.
+
+[View Task 4](Task-4-Complete-Digital-Growth-Campaign-and-KPI-Analytics/)
+
+**Note:** Task 4 uses simulated portfolio data. No live campaign or GA4 integration is claimed.
 
 ---
 
