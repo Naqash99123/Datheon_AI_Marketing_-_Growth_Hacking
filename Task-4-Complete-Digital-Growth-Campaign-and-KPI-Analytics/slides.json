@@ -1,0 +1,292 @@
+[
+  {
+    "section": "01 / EXECUTIVE REVIEW",
+    "title": "StudyPilot AI | Growth campaign & KPI analytics",
+    "sub": "Datheon AI Marketing & Growth Hacking · Task 4 · Naqash Naveed",
+    "lead": "A 28-day illustrative acquisition-to-paid pilot for a fictional student productivity product in Pakistan.",
+    "cards": [
+      [
+        "10,000",
+        "Sessions"
+      ],
+      [
+        "100",
+        "New paying customers"
+      ],
+      [
+        "PKR 750",
+        "Blended acquisition cost"
+      ],
+      [
+        "3.0×",
+        "Estimated LTV / CAC"
+      ]
+    ],
+    "take": "Decision: validate the tracking and retention assumptions before scaling. All numbers are simulated; no campaign ran."
+  },
+  {
+    "section": "02 / STRATEGY",
+    "title": "Turn deadline anxiety into a weekly study plan",
+    "lead": "Audience: Pakistani university students juggling lectures, assignments and revision. Positioning: a clear, actionable weekly study plan.",
+    "cards": [
+      [
+        "Acquire",
+        "Meta creatives 01–10; paid search for high intent"
+      ],
+      [
+        "Capture",
+        "Free weekly planner lead magnet; explicit email opt-in"
+      ],
+      [
+        "Activate",
+        "Sign up and create first weekly plan within 7 days"
+      ],
+      [
+        "Retain",
+        "Five-message nurture and weekly progress reminders"
+      ]
+    ],
+    "take": "Revenue hypothesis: freemium product with optional PKR 300/month premium. Validate offer and features before launch."
+  },
+  {
+    "section": "03 / SCORECARD",
+    "title": "Traffic quality and customer economics",
+    "lead": "Illustrative 28-day acquisition cohort; sessions and engagement attributed to users’ first acquisition group.",
+    "cards": [
+      [
+        "7,200",
+        "Distinct users"
+      ],
+      [
+        "62.1%",
+        "Engaged sessions / sessions"
+      ],
+      [
+        "8.0%",
+        "Leads / sessions"
+      ],
+      [
+        "4.6%",
+        "Signups / sessions"
+      ],
+      [
+        "1.0%",
+        "New paid / sessions"
+      ],
+      [
+        "PKR 75,000",
+        "Acquisition cost assumption"
+      ]
+    ],
+    "take": "Session-based ratios are descriptive, not GA4 session key-event rates. Customer conversion is deduplicated by user."
+  },
+  {
+    "section": "04 / FUNNEL",
+    "title": "Activation is the next growth lever",
+    "lead": "Nested user journey: each downstream user is included in the prior stage.",
+    "funnel": [
+      [
+        "Users",
+        7200
+      ],
+      [
+        "Leads",
+        800
+      ],
+      [
+        "Signups",
+        460
+      ],
+      [
+        "Activated",
+        286
+      ],
+      [
+        "Paid",
+        100
+      ]
+    ],
+    "cards": [
+      [
+        "11.1%",
+        "User → lead"
+      ],
+      [
+        "57.5%",
+        "Lead → signup"
+      ],
+      [
+        "62.2%",
+        "Signup → activation"
+      ],
+      [
+        "35.0%",
+        "Activation → paid"
+      ]
+    ],
+    "take": "340 leads do not sign up; 174 signups fail to activate. Test a simpler onboarding flow, then measure paid conversion."
+  },
+  {
+    "section": "05 / CHANNELS",
+    "title": "Campus referrals lead modeled cost efficiency",
+    "lead": "Compare channel economics on the same first-acquisition cohort, not last-click session attribution.",
+    "table": true,
+    "take": "Meta supplies 40% of sessions but has the highest modeled CAC. Search and campus referrals merit small controlled tests; low sample sizes and assumed costs limit confidence."
+  },
+  {
+    "section": "06 / UNIT ECONOMICS",
+    "title": "A 3× LTV/CAC ratio is a hypothesis, not proof",
+    "lead": "Base case: PKR 300 monthly revenue per paid customer × 75% gross margin = PKR 225 monthly contribution. Assume 10% monthly paid churn.",
+    "cards": [
+      [
+        "PKR 750",
+        "75,000 / 100 = CAC"
+      ],
+      [
+        "PKR 2,250",
+        "225 / 0.10 = gross-profit LTV"
+      ],
+      [
+        "3.0×",
+        "2,250 / 750"
+      ],
+      [
+        "3.33 mo",
+        "750 / 225 = simple payback"
+      ]
+    ],
+    "take": "Excludes taxes, discounts, changing margins and discounting; use realized cohort revenue, actual variable cost and retention before investing."
+  },
+  {
+    "section": "07 / SENSITIVITY",
+    "title": "Retention uncertainty drives the scale decision",
+    "lead": "Hold PKR 300 ARPU, 75% margin and PKR 750 CAC constant.",
+    "cards": [
+      [
+        "7.5% churn",
+        "PKR 3,000 LTV · 4.0× LTV/CAC"
+      ],
+      [
+        "10% churn",
+        "PKR 2,250 LTV · 3.0× LTV/CAC"
+      ],
+      [
+        "15% churn",
+        "PKR 1,500 LTV · 2.0× LTV/CAC"
+      ]
+    ],
+    "take": "At 15% churn, a 3× hurdle requires CAC ≤ PKR 500. Treat 3× as an internal pilot decision threshold, not an industry guarantee."
+  },
+  {
+    "section": "08 / CREATIVE & NURTURE",
+    "title": "Connect the previous creative work to measurable outcomes",
+    "lead": "Reuse Task 2’s pain-point, benefit and low-friction ad concepts. Task 3 is not present in the repository; this nurture flow is a proposed extension, not completed prior work.",
+    "cards": [
+      [
+        "Day 0",
+        "Deliver free weekly planner; CTA: download"
+      ],
+      [
+        "Day 2",
+        "Show a deadline-to-plan workflow; CTA: create plan"
+      ],
+      [
+        "Day 4",
+        "Offer a 10-minute setup tutorial; CTA: finish first plan"
+      ],
+      [
+        "Day 7",
+        "Share a study routine checklist; CTA: complete session"
+      ],
+      [
+        "Day 12",
+        "Explain optional premium value; CTA: view plan"
+      ]
+    ],
+    "take": "Measure confirmed opt-in, click, plan creation, unsubscribe and paid conversion. Use consent, a clear unsubscribe link and stop nurture after purchase."
+  },
+  {
+    "section": "09 / MEASUREMENT",
+    "title": "Connect GA4 to a clean acquisition cohort",
+    "lead": "Before running any campaign, QA events and reconcile purchase counts with the billing ledger.",
+    "cards": [
+      [
+        "GA4",
+        "First user channel, users, sessions, engaged sessions"
+      ],
+      [
+        "Events",
+        "generate_lead, sign_up, first_plan_created (custom), purchase"
+      ],
+      [
+        "Attribution",
+        "UTM source / medium / campaign / content; preserve first-touch cohort"
+      ],
+      [
+        "Costs",
+        "Join actual media and allocated acquisition costs by channel; no PII in GA4"
+      ]
+    ],
+    "take": "Use DebugView and test transactions; deduplicate users and transaction_id, validate PKR, mark key events, document consent and compare reporting windows."
+  },
+  {
+    "section": "10 / PLAYBOOK",
+    "title": "Run three controlled tests before reallocating budget",
+    "lead": "Proposed priorities and stopping rules; not measured results.",
+    "cards": [
+      [
+        "P1 • Activation",
+        "Short vs existing onboarding; primary 7-day plan creation / signups; target +10 percentage points; guardrail errors."
+      ],
+      [
+        "P2 • Creative",
+        "Ad 01 benefit vs Ad 02 pain; equal audience/budget; primary CAC, secondary CTR; target CAC ≤ PKR 750."
+      ],
+      [
+        "P3 • Referral",
+        "Campus ambassador pilot vs matched campus holdout; primary incremental paid customers and CAC; target ≤ PKR 500."
+      ]
+    ],
+    "take": "Pre-register sample size from baseline, MDE and power; run ≥2 full weeks plus conversion lag, avoid early stopping, monitor quality and opt-outs."
+  },
+  {
+    "section": "11 / NEXT 90 DAYS",
+    "title": "A stage-gated roadmap",
+    "lead": "Do not commit incremental spend until actual measurement is trustworthy.",
+    "cards": [
+      [
+        "Days 1–30",
+        "Analytics owner: implement instrumentation, consent, QA, baseline; launch small pilots."
+      ],
+      [
+        "Days 31–60",
+        "Growth + product: run onboarding and creative experiments; reconcile costs weekly."
+      ],
+      [
+        "Days 61–90",
+        "Growth lead: compare cohort retention, LTV/CAC and payback; increase winning budgets gradually if thresholds pass."
+      ]
+    ],
+    "take": "Gate: measured CAC ≤ PKR 750, activation ≥70%, projected LTV/CAC ≥3× with retained cohorts; report uncertainty and stop if quality deteriorates."
+  },
+  {
+    "section": "12 / HANDOFF",
+    "title": "Open the interactive KPI dashboard",
+    "lead": "The dashboard recalculates channel totals, conversion ratios, CAC, gross-profit LTV and payback from the included illustrative dataset.",
+    "cards": [
+      [
+        "Dashboard",
+        "Select a channel and change ARPU, margin or churn assumptions."
+      ],
+      [
+        "Dataset",
+        "campaign_data.csv: five synthetic first-acquisition channel rows."
+      ],
+      [
+        "Next step",
+        "Replace sample data with an approved GA4 cohort export + actual costs and paid-customer ledger."
+      ]
+    ],
+    "take": "No live GA4 property or Looker Studio report exists for this fictional project. Publish the static dashboard through GitHub Pages when enabled; run offline now."
+  }
+]
