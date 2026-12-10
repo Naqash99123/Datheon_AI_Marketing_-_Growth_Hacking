@@ -35,6 +35,9 @@ StudyPilot AI and its personas are fictional. No primary interviews, surveys, pr
 - Let users mark sessions complete and see progress.
 - Offer optional premium features only after validating demand.
 
+## Prioritization note
+The detailed experiment brief uses a normalized 0–10 ICE-style product score: 4.80 for acquisition, 4.80 for activation and 3.84 for retention. The first two tie; the sequence reflects the acquisition dependency. The PDF and Word report summarize the experiments without numerical ICE scores.
+
 ## How to use this repository
 Open the PDF for the executive summary. The Markdown files provide editable detail. The CSV is a template; do not fill it with invented results.
 

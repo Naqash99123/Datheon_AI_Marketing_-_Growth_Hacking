@@ -1,4 +1,4 @@
-first_acquisition_channel,sessions,users,engaged_sessions,leads,signups,activated_users,new_paid_customers,acquisition_cost_pkr
+first_acquisition_channel,sessions,users,engaged_sessions,leads,signups,activated_users_within_24h,new_paid_customers,acquisition_cost_pkr
 Paid social (Meta),4000,2900,2300,280,140,84,28,32000
 Paid search,2000,1500,1300,180,100,65,25,21000
 Organic search,1800,1300,1170,126,81,49,16,9000

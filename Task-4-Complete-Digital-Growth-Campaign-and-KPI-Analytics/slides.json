@@ -31,7 +31,7 @@
     "cards": [
       [
         "Acquire",
-        "Meta creatives 01–10; paid search for high intent"
+        "Meta-suitable Task 2 creatives; paid search for high intent"
       ],
       [
         "Capture",
@@ -39,7 +39,7 @@
       ],
       [
         "Activate",
-        "Sign up and create first weekly plan within 7 days"
+        "Add a course and dated task; create first weekly plan within 24 hours"
       ],
       [
         "Retain",
@@ -83,7 +83,7 @@
   {
     "section": "04 / FUNNEL",
     "title": "Activation is the next growth lever",
-    "lead": "Nested user journey: each downstream user is included in the prior stage.",
+    "lead": "Nested user journey: each downstream user is included in the prior stage. Activation = first weekly plan within 24 hours after adding a course and dated task.",
     "funnel": [
       [
         "Users",
@@ -117,7 +117,7 @@
       ],
       [
         "62.2%",
-        "Signup → activation"
+        "Signup → 24h activation"
       ],
       [
         "35.0%",
@@ -236,7 +236,7 @@
     "cards": [
       [
         "P1 • Activation",
-        "Short vs existing onboarding; primary 7-day plan creation / signups; target +10 percentage points; guardrail errors."
+        "Short vs existing onboarding; primary 24-hour plan creation / signups; target +10 percentage points; guardrail errors."
       ],
       [
         "P2 • Creative",
@@ -267,7 +267,7 @@
         "Growth lead: compare cohort retention, LTV/CAC and payback; increase winning budgets gradually if thresholds pass."
       ]
     ],
-    "take": "Gate: measured CAC ≤ PKR 750, activation ≥70%, projected LTV/CAC ≥3× with retained cohorts; report uncertainty and stop if quality deteriorates."
+    "take": "Gate: measured CAC ≤ PKR 750, 24-hour activation ≥70%, projected LTV/CAC ≥3× with retained cohorts; report uncertainty and stop if quality deteriorates."
   },
   {
     "section": "12 / HANDOFF",

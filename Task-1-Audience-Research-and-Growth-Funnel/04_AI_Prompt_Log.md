@@ -31,8 +31,8 @@ Created the acquisition, activation, retention, referral and revenue framework, 
 **How output was used:**  
 Created three experiment briefs. ICE scores are subjective prioritization estimates, not data.
 
-## Human review and validation
-AI-generated suggestions were reviewed for:
+## Review and validation checklist
+Use these criteria when reviewing AI-assisted suggestions:
 - Clear distinction between assumptions and verified evidence.
 - No invented survey findings, testimonials or product performance claims.
 - Practical measurement definitions.

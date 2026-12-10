@@ -6,7 +6,7 @@ A fictional 28-day pilot for Pakistani university students; the Task 1 positioni
 Target audience: students with competing deadlines; message: turn academic tasks into a clear plan. Proposed landing page: clear product benefits, planner lead magnet, opt-in form, mobile signup, consent and honest feature claims. Test Meta Ad 01 (benefit) against Ad 02 (pain point); paid search for study planner intent; organic educational content; campus ambassadors/referrals. Email is a nurture touchpoint, not separately credited as a new acquisition channel.
 
 ## 2. Data and KPI reconciliation
-All counts are synthetic. Each user belongs to one first-acquisition group; sessions and engaged sessions are assigned to that group, not the session's last-click source. Downstream funnel counts are unique users from the previous stage; assume leads precede signups and activation precedes payment. The 28-day example counts conversions in the window and does not establish matured cohort retention. For an actual campaign follow each acquisition cohort for the same conversion window and exclude incomplete cohorts. Campus/referral and direct/other are custom groupings, not claimed as exact GA4 default channel names.
+All counts are synthetic. Each user belongs to one first-acquisition group; sessions and engaged sessions are assigned to that group, not the session's last-click source. Downstream funnel counts are unique users from the previous stage; assume leads precede signups and activation precedes payment. To match Task 1, activation requires adding a course, adding a dated task and creating the first weekly plan within 24 hours of signup. The 286 synthetic activated users meet that assumed definition. Retention and referral-event counts were not supplied; the acquisition-channel label Campus/referral is not an observed referral rate. The 28-day example counts conversions in the window and does not establish matured cohort retention. For an actual campaign follow each acquisition cohort for the same conversion window and exclude incomplete cohorts. Campus/referral and direct/other are custom groupings, not claimed as exact GA4 default channel names.
 
 | Channel | Sessions | Users | Engaged sessions | Leads | Signups | Activated | New paid | Cost PKR | CAC PKR |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
@@ -37,17 +37,17 @@ Assume monthly premium ARPU PKR 300, gross margin 75%, constant paid monthly chu
 ## 4. GA4 implementation and live dashboard migration
 1. Create a real property/data stream for the product once authorized. Deploy GA4 tag via the approved implementation. Apply consent and never send personally identifying data.
 2. Use consistent campaign UTMs: utm_source=meta, utm_medium=paid_social, utm_campaign=studypilot_pilot, utm_content=ad01_benefit (example). Use platform auto-tagging where applicable; avoid UTMs on internal links.
-3. Capture recommended `generate_lead`, `sign_up`, and `purchase` [3], and custom `first_plan_created` with non-PII plan metadata. Activate within seven days of signup. Mark business events as key events. Purchase includes unique transaction_id, value, currency=PKR. Use product/backend records for first paid customer and subscription churn, not event counts alone. Dedupe unique users, retries and purchases; exclude test/internal traffic.
+3. Capture recommended `generate_lead`, `sign_up`, and `purchase` [3], and custom `first_plan_created` with non-PII plan metadata. Define activation as adding a course and dated task and creating a first weekly plan within 24 hours of signup. Mark business events as key events. Purchase includes unique transaction_id, value, currency=PKR. Use product/backend records for first paid customer and subscription churn, not event counts alone. Dedupe unique users, retries and purchases; exclude test/internal traffic.
 4. Verify with DebugView and a test transaction; reconcile GA4 to backend, document consent loss, attribution, timezone, conversion lag and discrepancy thresholds. Compare first-user acquisition dimension [2] for cohort metrics; do not blend session and user scopes casually.
 5. Export approved cohort data by first-user channel, join actual costs and customer ledger at matching grain, validate sums and publish a Looker Studio report (or update the included dashboard). Suggested pages: scorecard, channel CAC, user funnel, cohort retention, experiment tracker. Share read-only links only after permission and data QA. This repository contains no live GA4 credentials or fabricated live report link.
 
 ## 5. Proposed email nurture
-Deliver the weekly study planner on day 0 with clear opt-in; day 2: deadline-to-plan tutorial; day 4: finish first plan; day 7: checklist and progress prompt; day 12: optional premium value. Each message has one CTA, mobile-friendly copy, unsubscribe, suppression on opt-out, and exit upon purchase. Measure confirmed opt-in, unique click rate, signup, 7-day activation, paid conversion and opt-out; do not infer open-rate accuracy.
+Deliver the weekly study planner on day 0 with clear opt-in; day 2: deadline-to-plan tutorial; day 4: finish first plan; day 7: checklist and progress prompt; day 12: optional premium value. Each message has one CTA, mobile-friendly copy, unsubscribe, suppression on opt-out, and exit upon purchase. Measure confirmed opt-in, unique click rate, signup, 24-hour activation, paid conversion and opt-out; do not infer open-rate accuracy.
 
 ## 6. Optimization experiments
 | Priority | Hypothesis and treatment | Primary decision metric | Guardrail / criterion |
 |---|---|---|---|
-| P1 | Reduce onboarding to first weekly plan; randomized current vs simplified | 7-day activation per signup | +10 percentage points; no material increase in setup errors |
+| P1 | Reduce onboarding to first weekly plan; randomized current vs simplified | 24-hour activation per signup | +10 percentage points; no material increase in setup errors |
 | P2 | Compare Task 2 Ad 01 vs Ad 02 with same audience, offer, placement and budget | CAC for new paid customers | CAC ≤ PKR 750, no lower activation quality |
 | P3 | Campus ambassador pilot vs matched campus holdout | Incremental paid customers and incremental CAC | CAC ≤ PKR 500; no spam or incentive abuse |
 
@@ -56,10 +56,13 @@ Pre-register outcome, baseline, MDE, power/sample size and assignment; run at le
 ## 7. 30/60/90-day roadmap
 - 1–30: analytics owner validates tracking, consent and cost joins; growth interviews students and launches small pilot only after verification.
 - 31–60: growth/product run P1/P2/P3, review weekly and reconcile acquisition costs and billing. Iterate lead magnet and onboarding.
-- 61–90: growth lead reviews mature paid cohorts, churn, CAC, activation, LTV/CAC and payback; scale winners gradually if CAC ≤ PKR 750, activation ≥70%, modeled LTV/CAC ≥3× supported by measured retention and guardrails pass; otherwise iterate or stop.
+- 61–90: growth lead reviews mature paid cohorts, churn, CAC, activation, LTV/CAC and payback; scale winners gradually if CAC ≤ PKR 750, 24-hour activation ≥70%, modeled LTV/CAC ≥3× supported by measured retention and guardrails pass; otherwise iterate or stop.
 
 ## 8. References
 [1] Google Analytics Help, engagement and bounce rate: https://support.google.com/analytics/answer/12195621
 [2] Google Analytics Help, user acquisition report: https://support.google.com/analytics/answer/12922540
 [3] Google Analytics Help, recommended events: https://support.google.com/analytics/answer/9267735
 Internal portfolio references: Task 1 README and Task 2 campaign strategy/copy bank. No external benchmark was used to manufacture the simulated values.
+
+### Connection to AARRR
+The simulated dataset measures acquisition, activation, and revenue conversion. For retention, measure Week-1 core-action retention among matured activation cohorts. For referral, capture a distinct `referral_sent` / `referral_signup` event and report unique referring users divided by eligible active users. No actual retention, referral-rate, or observed churn data are available; the LTV inputs are scenario assumptions.

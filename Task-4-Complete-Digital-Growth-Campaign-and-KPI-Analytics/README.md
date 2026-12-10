@@ -36,3 +36,6 @@ From this Task 4 folder: `npm install --no-save --package-lock=false pptxgenjs` 
 
 ## Context
 [Task 1 — Audience and growth funnel](../Task-1-Audience-Research-and-Growth-Funnel/) · [Task 2 — Ad creative and copy](../Task-2-Multi-Variant-AI-Ad-Creative-and-Copy/).
+
+### Measurement consistency and validation
+Activation follows Task 1: a course and dated task are added, and a first weekly plan is created within 24 hours of signup. All 286 activated users are illustrative. Actual Week-1 retention, referral-event rates and churn must be measured before making performance claims. The PowerPoint builder reads the CSV; the offline dashboard embeds a copy of the same data. Run `node validate.cjs` after edits to check consistency. If replacing the dataset, update the embedded dashboard data, slide figures and narrative together; the supplied deck is a fixed case-study snapshot.

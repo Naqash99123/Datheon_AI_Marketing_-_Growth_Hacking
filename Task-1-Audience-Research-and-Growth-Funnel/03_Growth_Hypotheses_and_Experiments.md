@@ -5,9 +5,9 @@ Experiments are ranked using a simple ICE-style score:
 - Impact: expected potential effect, 1–5.
 - Confidence: strength of current rationale, 1–5.
 - Ease: feasibility with limited time/budget, 1–5.
-- ICE score = (Impact × Confidence × Ease) ÷ 3.
+- ICE-style score (out of 10) = (Impact × Confidence × Ease) ÷ 125 × 10. The maximum raw product is 5 × 5 × 5 = 125.
 
-Scores are subjective planning estimates, not measured results. Re-score after learning.
+Scores are subjective planning estimates, not measured results. Re-score after learning. Acquisition and activation tie; acquisition is listed first because a working acquisition path is needed before an onboarding test. Retention follows once users activate reliably.
 
 ## Priority 1 — Show the product outcome in short-form creative
 **Funnel stage:** Acquisition  
@@ -21,7 +21,7 @@ Scores are subjective planning estimates, not measured results. Re-score after l
 - Secondary metrics: Cost per landing-page visit (if paid), sign-up rate, video completion rate.
 - Proposed decision rule: After at least 1,000 impressions per variant (or a pre-agreed small test budget), compare CTR and downstream sign-up quality. Treat small samples as directional; do not claim statistical certainty.
 - Guardrails: Comments/feedback quality, negative feedback, frequency, and no misleading grade guarantees.
-- ICE: Impact 4, Confidence 3, Ease 5 → 20.0/3 = 6.7/10 (normalized to 10).
+- ICE: Impact 4, Confidence 3, Ease 5 → (4 × 3 × 5) / 125 × 10 = **4.80/10**.
 
 ## Priority 2 — Reduce friction to first plan
 **Funnel stage:** Activation  
@@ -34,7 +34,7 @@ Scores are subjective planning estimates, not measured results. Re-score after l
 - Secondary metrics: Median time to first plan; onboarding completion; support questions.
 - Proposed decision rule: Run with at least 30 new users per variant if feasible; otherwise use 5–8 moderated usability sessions first and treat findings as qualitative. A directional improvement of 10 percentage points is a proposed practical threshold, not a forecast.
 - Guardrails: User ability to delete sample data, no forced notifications, no increase in errors.
-- ICE: Impact 5, Confidence 4, Ease 3 → 20.0/3 = 6.7/10.
+- ICE: Impact 5, Confidence 4, Ease 3 → (5 × 4 × 3) / 125 × 10 = **4.80/10**.
 
 ## Priority 3 — Build a weekly return habit with a user-controlled review
 **Funnel stage:** Retention  
@@ -43,11 +43,11 @@ Scores are subjective planning estimates, not measured results. Re-score after l
 - Audience: Activated users who have opted in to reminders.
 - Variant A: No reminder.
 - Variant B: One weekly reminder at the user's chosen time.
-- Primary metric: Week-1 retained users (core action completed in the next 7-day period).
+- Primary metric: Week-1 retention rate = opted-in activated users completing a core action in the next 7-day period ÷ eligible activated users assigned to that variant.
 - Secondary metrics: Reminder open/click rate, plan reviews, opt-outs.
 - Proposed decision rule: Compare comparable signup cohorts; aim for at least 30 users per group where possible. If the sample is smaller, report counts and qualitative feedback rather than declaring a winner.
 - Guardrails: Opt-out rate, complaints, quiet hours, and notification fatigue.
-- ICE: Impact 4, Confidence 3, Ease 4 → 16.0/3 = 5.3/10.
+- ICE: Impact 4, Confidence 3, Ease 4 → (4 × 3 × 4) / 125 × 10 = **3.84/10**.
 
 ## Experiment sequencing
 1. Validate the problem and message through interviews before spending on ads.
